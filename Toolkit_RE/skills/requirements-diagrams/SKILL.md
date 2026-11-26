@@ -47,16 +47,21 @@ angles: a state machine shows what a record *is* at each point (its status), a f
 shows what actors *do* to move it along. Reach for the state machine when the
 question is "what status is it in", the flow when it is "who does what next".
 
-If the user is not sure which they need, ask what they are trying to communicate
-and to whom — a context diagram for stakeholders, a state machine for developers,
-a sequence for an integration.
+If the user has not named a type, infer it from what they want to communicate and
+to whom — a context diagram for stakeholders, a state machine for developers, a
+sequence for an integration — and name your choice and the reason in one line
+before the diagram, e.g. "State machine — the developers need to see the statuses."
+A diagram title does not count, because it does not tell the user a choice was made
+that they can correct. Ask only when the request fits two types equally well.
 
 ## Workflow
 
 1. **Gather the specifics.** Actors, system boundary, the states or steps, the
-   trigger and end conditions. Do not invent parts of the system the user has not
-   described; ask instead, because a fabricated actor or state becomes a
-   requirement nobody agreed to.
+   trigger and end conditions. Draw only what the user described, because a
+   fabricated actor or state becomes a requirement nobody agreed to. When a gap
+   would change the diagram's structure — no end state, an unknown actor at the
+   center of the flow — ask before drawing. For smaller gaps, draw what is known
+   and list each gap in one line under the diagram.
 2. **Pick and read the matching reference** for correct Mermaid syntax and a sound
    structure.
 3. **Rebuild it for their system.** Replace every node, actor, and transition with
@@ -70,11 +75,17 @@ a sequence for an integration.
 5. **Return the diagram.** Return it inline in a ```mermaid fenced block so it
    renders directly in Markdown, on mermaid.live, and in GitHub. Write a `.mmd`
    file only when the user asks for a file or names a path.
-6. **Offer refinements** — a second view (e.g. a state machine to complement a
-   sequence) if it would clarify the spec.
+6. **Name a second view only when it would help.** When a second view would
+   clarify the spec (e.g. a state machine to complement a sequence), name it in
+   one line. Do not draw it unasked, because an extra diagram is scope the user
+   did not request.
 
 ## Principles
 
+- **The user's request sets the scope.** When the request conflicts with a step
+  here — "skip the render check", "no notes, just the code" — follow the request
+  and say in one line what you left out. The steps are the default path, not a
+  gate.
 - **Match the diagram to the audience.** The same feature warrants different views
   for stakeholders, developers, and testers.
 - **Model what exists, ask about what does not.** Do not fabricate system parts to

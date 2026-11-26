@@ -11,7 +11,7 @@
     {
       "name": "requirements-toolkit",
       "description": "Five guided skills for AI-assisted requirements work — plan elicitation, draft testable requirements, review them, generate test cases, and produce spec diagrams.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "productivity",
       "source": {
         "source": "local",

@@ -17,12 +17,12 @@ and how to read it. The prompt used is [`requirement-review.md`](../requirement-
 | # | Finding | Type | Risk | Suggested improvement | Severity |
 |---|---|---|---|---|---|
 | 1 | "managers" is undefined — line manager, department manager, or any manager? | Ambiguity | Wrong person approves, or nobody can | Define the approver rule (e.g. the requester's direct line manager) | HIGH |
-| 2 | No rejection path — only approval is described | Missing business rule | Requests cannot be declined or returned | Add reject and request-changes outcomes with comments | HIGH |
+| 2 | No rejection path — only approval is described *(Missing Evidence)* | Missing business rule | Requests cannot be declined or returned | Add reject and request-changes outcomes with comments | HIGH |
 | 3 | "update the calendar" — which calendar, and what if the update fails? | Ambiguity + missing error handling | Approved leave not reflected; double-booking | Name the target calendar and define failure handling | MEDIUM |
 | 4 | "fast" is not measurable | Testability | Cannot be verified or agreed | Set a target, e.g. approval action completes under 2 s at the 95th percentile | MEDIUM |
 | 5 | "lots of users" is not a number | Testability | Capacity cannot be designed or tested | State expected and peak concurrent users | MEDIUM |
-| 6 | No mention of who may see or audit approvals | Traceability / security | Decisions not accountable | Add audit of approval decisions (see Audit Trail pattern) | LOW |
-| 7 | Segregation of duties not addressed | Missing business rule | A manager could approve their own request | Prevent self-approval | LOW |
+| 6 | No mention of who may see or audit approvals *(Missing Evidence)* | Traceability / security | Decisions not accountable | Add audit of approval decisions (see Audit Trail pattern) | LOW |
+| 7 | Segregation of duties not addressed *(Inferred)* | Missing business rule | A manager could approve their own request | Prevent self-approval | LOW |
 
 ---
 

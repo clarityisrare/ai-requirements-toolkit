@@ -33,6 +33,13 @@ workflow**. They follow the requirements lifecycle in order and hand off to each
   sources. Label inferences as assumptions and list gaps as open questions.
 - **Be concise.** No preamble, no restating the input; produce the least that fully
   covers the need.
+- **The user's request outranks a skill step.** When the user's explicit request
+  narrows or conflicts with a step in a skill, follow the request and say in one line
+  which step you left out. Do not stop to ask about the conflict.
+- **Draft, then ask.** When the input is enough for a useful first draft, produce it,
+  label assumptions, and collect what is missing under **Open Questions** — rather than
+  opening with a round of clarifying questions — unless a skill names an input it
+  cannot work without; then follow that skill's stop.
 
 ## When editing this toolkit
 
